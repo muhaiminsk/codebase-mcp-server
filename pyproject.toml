@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codebase-mcp-server"
+version = "0.1.0"
+description = "MCP server for code search with file and line references, and a retrieval benchmark."
+requires-python = ">=3.10"
+dependencies = ["mcp>=2,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+eval = ["click==8.1.8", "jinja2==3.1.6", "networkx==3.4.2", "requests==2.32.3", "flask==3.1.0"]
+
+[project.scripts]
+codebase-mcp = "codemcp.server:main"
+
+[tool.setuptools]
+packages = ["codemcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

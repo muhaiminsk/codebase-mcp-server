@@ -1,0 +1,177 @@
+{
+  "click": {
+    "version": "8.1.8",
+    "chunks": 562,
+    "questions": 156,
+    "results": {
+      "40-line windows": {
+        "recall_1": 5.1,
+        "recall_5": 26.3,
+        "recall_10": 35.3,
+        "mrr_10": 0.141,
+        "ms_per_query": 0.16
+      },
+      "whole functions": {
+        "recall_1": 9.0,
+        "recall_5": 23.7,
+        "recall_10": 33.3,
+        "mrr_10": 0.162,
+        "ms_per_query": 0.17
+      },
+      "+ split identifiers": {
+        "recall_1": 30.1,
+        "recall_5": 61.5,
+        "recall_10": 75.0,
+        "mrr_10": 0.424,
+        "ms_per_query": 0.13
+      },
+      "+ name and path weight": {
+        "recall_1": 34.6,
+        "recall_5": 64.1,
+        "recall_10": 76.3,
+        "mrr_10": 0.468,
+        "ms_per_query": 0.13
+      }
+    }
+  },
+  "jinja2": {
+    "version": "3.1.6",
+    "chunks": 907,
+    "questions": 292,
+    "results": {
+      "40-line windows": {
+        "recall_1": 6.2,
+        "recall_5": 15.1,
+        "recall_10": 22.6,
+        "mrr_10": 0.103,
+        "ms_per_query": 0.23
+      },
+      "whole functions": {
+        "recall_1": 10.6,
+        "recall_5": 19.5,
+        "recall_10": 24.3,
+        "mrr_10": 0.139,
+        "ms_per_query": 0.29
+      },
+      "+ split identifiers": {
+        "recall_1": 26.0,
+        "recall_5": 49.3,
+        "recall_10": 58.6,
+        "mrr_10": 0.365,
+        "ms_per_query": 0.15
+      },
+      "+ name and path weight": {
+        "recall_1": 31.8,
+        "recall_5": 59.2,
+        "recall_10": 67.8,
+        "mrr_10": 0.437,
+        "ms_per_query": 0.16
+      }
+    }
+  },
+  "flask": {
+    "version": "3.1.0",
+    "chunks": 411,
+    "questions": 179,
+    "results": {
+      "40-line windows": {
+        "recall_1": 7.3,
+        "recall_5": 19.0,
+        "recall_10": 25.1,
+        "mrr_10": 0.118,
+        "ms_per_query": 0.15
+      },
+      "whole functions": {
+        "recall_1": 10.1,
+        "recall_5": 19.6,
+        "recall_10": 28.5,
+        "mrr_10": 0.146,
+        "ms_per_query": 0.14
+      },
+      "+ split identifiers": {
+        "recall_1": 28.5,
+        "recall_5": 62.0,
+        "recall_10": 72.1,
+        "mrr_10": 0.425,
+        "ms_per_query": 0.11
+      },
+      "+ name and path weight": {
+        "recall_1": 33.5,
+        "recall_5": 65.9,
+        "recall_10": 76.5,
+        "mrr_10": 0.47,
+        "ms_per_query": 0.11
+      }
+    }
+  },
+  "requests": {
+    "version": "2.32.3",
+    "chunks": 294,
+    "questions": 121,
+    "results": {
+      "40-line windows": {
+        "recall_1": 12.4,
+        "recall_5": 34.7,
+        "recall_10": 49.6,
+        "mrr_10": 0.229,
+        "ms_per_query": 0.09
+      },
+      "whole functions": {
+        "recall_1": 17.4,
+        "recall_5": 37.2,
+        "recall_10": 50.4,
+        "mrr_10": 0.269,
+        "ms_per_query": 0.09
+      },
+      "+ split identifiers": {
+        "recall_1": 33.1,
+        "recall_5": 63.6,
+        "recall_10": 73.6,
+        "mrr_10": 0.458,
+        "ms_per_query": 0.07
+      },
+      "+ name and path weight": {
+        "recall_1": 40.5,
+        "recall_5": 74.4,
+        "recall_10": 81.0,
+        "mrr_10": 0.551,
+        "ms_per_query": 0.08
+      }
+    }
+  },
+  "networkx": {
+    "version": "3.4.2",
+    "chunks": 7606,
+    "questions": 1219,
+    "results": {
+      "40-line windows": {
+        "recall_1": 4.3,
+        "recall_5": 10.9,
+        "recall_10": 15.4,
+        "mrr_10": 0.072,
+        "ms_per_query": 3.05
+      },
+      "whole functions": {
+        "recall_1": 12.0,
+        "recall_5": 22.6,
+        "recall_10": 28.5,
+        "mrr_10": 0.166,
+        "ms_per_query": 2.75
+      },
+      "+ split identifiers": {
+        "recall_1": 16.3,
+        "recall_5": 39.1,
+        "recall_10": 51.0,
+        "mrr_10": 0.258,
+        "ms_per_query": 2.39
+      },
+      "+ name and path weight": {
+        "recall_1": 24.8,
+        "recall_5": 53.0,
+        "recall_10": 66.1,
+        "mrr_10": 0.369,
+        "ms_per_query": 2.31
+      }
+    }
+  }
+}
