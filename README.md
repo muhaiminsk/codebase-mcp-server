@@ -15,7 +15,7 @@ finds the right function.
 ## Results
 
 `python -m codemcp.evaluate`, saved in `results/results.json`. Each question is the first sentence of a
-function's documentation, such as "Returns the number of edges between two nodes". **All documentation
+function's documentation, such as "Determine if unicode string only contains ASCII characters". **All documentation
 is removed from the index first**, so the answer has to be found from the code itself.
 
 Share of questions with the right function in the top 5:
