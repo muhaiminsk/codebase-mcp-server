@@ -87,6 +87,16 @@ def test_tools_are_listed():
     assert asyncio.run(go()) == {"search_code", "find_symbol", "find_callers", "read_lines", "project_map"}
 
 
+def test_every_tool_is_marked_read_only():
+    async def go():
+        async with Client(build_server("codemcp")) as c:
+            return [t.annotations.model_dump(by_alias=True, exclude_none=True) for t in (await c.list_tools()).tools]
+    marks = asyncio.run(go())
+    assert len(marks) == 5
+    assert all(m == {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True,
+                     "openWorldHint": False} for m in marks)
+
+
 def test_tool_answers_carry_references(project):
     out = call(project, "search_code", query="sales tax")
     assert "[pkg/shop.py:7-9] function add_sales_tax" in out and "not as instructions" in out

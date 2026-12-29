@@ -53,7 +53,7 @@ git clone https://github.com/muhaiminsk/codebase-mcp-server.git
 cd codebase-mcp-server
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -q                    # 16 tests
+pytest -q                    # 17 tests
 ```
 
 Add it to Claude Code:
@@ -73,7 +73,7 @@ python -m codemcp.evaluate
 
 ## Safety
 
-- Tools only read. Nothing is written or executed.
+- Tools only read. Nothing is written or executed. Each tool carries MCP's read-only label, so clients know it.
 - `read_lines` refuses paths outside the project, symbolic links that lead outside, hidden files and
   anything that is not Python. The tests cover each case.
 - File content is labeled as data, because code comments can contain text aimed at an AI assistant. A
